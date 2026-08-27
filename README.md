@@ -1,7 +1,9 @@
 🎀 اسم المشروع
 
 لعبة سباق الطريق | Retro Cute Road Racing Game
-
+<p align="center">
+  <img src="game-screenshot.png" alt="Retro Road Racing Game" width="900">
+</p>
 🌸 وصف قصير
 
 🏎️💨 لعبة سباق طريق صغيرة ولطيفة بطابع Retro مستوحى من ألعاب الأركيد الكلاسيكية!
